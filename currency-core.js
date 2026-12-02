@@ -1,9 +1,9 @@
 (function(root){
   'use strict';
-  const euro={"EUR":1,"CNY":7.2472,"USD":1.0894,"GBP":0.8349,"JPY":173.91,"HKD":8.5326,"SGD":1.4071,"AUD":1.6479,"CAD":1.5554,"KRW":1449.87};
+  const euro={"EUR":1,"CNY":7.2306,"USD":1.0856,"GBP":0.83385,"JPY":175.17,"HKD":8.5072,"SGD":1.4055,"AUD":1.6386,"CAD":1.5477,"KRW":1441.01};
   const codes=['CNY','USD','EUR','GBP','JPY','HKD','SGD','AUD','CAD','KRW','RUB','MOP','TWD'];
-  const snapshot={date:'2026-11-30',source:'European Central Bank',url:'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml',rates:Object.fromEntries(codes.map(c=>[c,c==='RUB'?12.3651:c==='MOP'?euro.HKD/euro.CNY*1.03:c==='TWD'?4.8759999999999994:euro[c]/euro.CNY]))};
-  const rubReference={"date":"2026-12-01","source":"Bank of Russia","url":"https://www.cbr.ru/scripts/XML_daily.asp?date_req=01/12/2026","nominal":1,"value":12.3651,"rate":12.3651};
+  const snapshot={date:'2026-12-02',source:'European Central Bank',url:'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml',rates:Object.fromEntries(codes.map(c=>[c,c==='RUB'?12.4308:c==='MOP'?euro.HKD/euro.CNY*1.03:c==='TWD'?4.8759999999999994:euro[c]/euro.CNY]))};
+  const rubReference={"date":"2026-12-03","source":"Bank of Russia","url":"https://www.cbr.ru/scripts/XML_daily.asp?date_req=03/12/2026","nominal":1,"value":12.4308,"rate":12.4308};
   function reference(code){return code==='RUB'?rubReference:code==='MOP'?{date:snapshot.date,source:'AMCM / ECB cross rate',url:'https://www.amcm.gov.mo/en/currency/currency-in-circulation-in-macao/coins/currency-in-circulation-in-macao',peg:1.03,baseCurrency:'HKD',baseSourceUrl:snapshot.url}:code==='TWD'?{"date":"2026-10-27","observedAt":"2026-10-27 07:51","source":"Bank of Taiwan / calculated midpoint","url":"https://rate.bot.com.tw/xrt?Lang=zh-TW","buy":4.846,"sell":4.906,"rate":4.8759999999999994}:snapshot}
   function validRate(n){return Number.isFinite(n)&&n>0&&n<=1000000}
   function convert(cny,code,rates=snapshot.rates){if(!codes.includes(code)||!validRate(rates[code])||!Number.isFinite(cny))throw Error('Invalid currency or amount');return cny*rates[code]}
