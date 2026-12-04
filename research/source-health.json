@@ -749,9 +749,8 @@
     {
       "url": "https://www.dxal.gov.cn/dxal/c100053/202604/c13_334617.shtml",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.dxal.gov.cn/dxal/c100053/202604/c13_334617.shtml"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://jphgeopark.cn/index.php?a=type&c=article&tid=25",
@@ -762,9 +761,8 @@
     {
       "url": "https://xxgk.jl.gov.cn/zcbm/fgw_136483/gkml/202308/t20230801_8770940.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 206,
-      "finalUrl": "https://xxgk.jl.gov.cn/zcbm/fgw_136483/gkml/202308/t20230801_8770940.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://jtt.hunan.gov.cn/jtt/jjzdgz/xxds/dsgs/202210/t20221019_29073478.html",
@@ -810,9 +808,8 @@
     {
       "url": "https://www.eco-city.gov.cn/p1/zwgg/20211104/46150.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 206,
-      "finalUrl": "https://www.eco-city.gov.cn/p1/zwgg/20211104/46150.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://whly.tj.gov.cn/XWDTYXWZX6562/gzdtnew/202210/t20221027_6019690.html",
@@ -831,36 +828,33 @@
     {
       "url": "https://whly.hebei.gov.cn/c/2025-08-21/582108.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whly.hebei.gov.cn/c/2025-08-21/582108.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://whly.hebei.gov.cn/c/2023-12-11/574692.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whly.hebei.gov.cn/c/2023-12-11/574692.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://wenwu.hebei.gov.cn/system/2023/09/27/030253954.shtml",
       "checked": "2026-12-04",
-      "status": "unavailable",
-      "reason": "timeout"
+      "status": "reachable",
+      "httpStatus": 206,
+      "finalUrl": "https://wenwu.hebei.gov.cn/system/2023/09/27/030253954.shtml"
     },
     {
       "url": "https://www.tjkp.org.cn/a_gz/kpjd/202201/t20220107_160537.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 206,
-      "finalUrl": "https://www.tjkp.org.cn/a_gz/kpjd/202201/t20220107_160537.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://www.panda.org.cn/en/service/ticket/",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 206,
-      "finalUrl": "https://www.panda.org.cn/en/service/ticket/"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://www.djy517.com/online.html?channelCode=mpyd",
@@ -872,9 +866,8 @@
     {
       "url": "https://www.sxd.cn/Guide?type=3",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 206,
-      "finalUrl": "https://www.sxd.cn/Guide?type=3"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://www.cddfct.cn/go-a2322.htm",
@@ -893,9 +886,8 @@
     {
       "url": "https://www.jiuzhai.com/intelligent-service/tickets",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.jiuzhai.com/intelligent-service/tickets"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://www.wlmq.gov.cn/wlmqs/c119295/202610/68c0c721ac9a4213a886064c2fcd4850.shtml",
@@ -945,30 +937,26 @@
     {
       "url": "https://whhlyt.nx.gov.cn/jqjd/ycs_66553/",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whhlyt.nx.gov.cn/jqjd/ycs_66553/"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://whhlyt.nx.gov.cn/jqjd/index_2.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whhlyt.nx.gov.cn/jqjd/index_2.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://whhlyt.nx.gov.cn/jqjd/index_3.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whhlyt.nx.gov.cn/jqjd/index_3.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://whhlyt.nx.gov.cn/jqjd/ycs_66553/index_1.html",
       "checked": "2026-12-04",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://whhlyt.nx.gov.cn/jqjd/ycs_66553/index_1.html"
+      "status": "unavailable",
+      "reason": "fetch failed"
     },
     {
       "url": "https://www.chnmus.net/ch/service/index.html",
