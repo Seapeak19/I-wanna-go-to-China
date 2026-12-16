@@ -231,8 +231,9 @@
     {
       "url": "https://www.3gmuseum.cn/web/article/1430008801670434816/web/content_1430008801670434816.html",
       "checked": "2026-12-16",
-      "status": "unavailable",
-      "reason": "fetch failed"
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.3gmuseum.cn/web/article/1430008801670434816/web/content_1430008801670434816.html"
     },
     {
       "url": "https://data.beijing.gov.cn/zyml/wnkfsj/63f3ccb5324d460091913b8d818686d7.htm",
@@ -243,8 +244,9 @@
     {
       "url": "https://www.hcdyc.cn/dyc/jqzx/jqgg/gydycjqhfmpyjdgg/index.html",
       "checked": "2026-12-16",
-      "status": "unavailable",
-      "reason": "fetch failed"
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.hcdyc.cn/dyc/jqzx/jqgg/gydycjqhfmpyjdgg/index.html"
     },
     {
       "url": "https://pcticket.chnmuseum.cn/",
@@ -605,8 +607,9 @@
     {
       "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/I00005037",
       "checked": "2026-12-16",
-      "status": "unavailable",
-      "reason": "fetch failed"
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/I00005037"
     },
     {
       "url": "https://www.shanghai.gov.cn/huangpu/index.html",
@@ -709,7 +712,7 @@
       "checked": "2026-12-16",
       "status": "restricted",
       "httpStatus": 200,
-      "finalUrl": "https://www.macaumuseum.gov.mo/(X(1)S(4xabqwvgvrhfb1fnv5k4g4xu))/visit/access?AspxAutoDetectCookieSupport=1"
+      "finalUrl": "https://www.macaumuseum.gov.mo/(X(1)S(djkfck3keelc0so4ajnckblc))/visit/access?AspxAutoDetectCookieSupport=1"
     },
     {
       "url": "https://www.nmns.edu.tw/ch/visit/ticket/",
